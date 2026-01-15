@@ -1,0 +1,190 @@
+# ==========================================
+# PBI-ANALYZER - GITIGNORE
+# ==========================================
+
+# ------------------------------------------
+# ARCHIVOS SENSIBLES / OUTPUT
+# ------------------------------------------
+# Salida generada (puede contener datos sensibles del modelo)
+output/
+outputs/
+export/
+exports/
+results/
+
+# Archivos Power BI (pueden contener datos de negocio)
+*.pbit
+*.pbix
+*.pbit.bak
+*.pbix.bak
+
+# Metadata extraída
+metadata*.json
+model_context*.jsonl
+model_documentation*.md
+
+# ------------------------------------------
+# PYTHON
+# ------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# ------------------------------------------
+# ENTORNOS VIRTUALES
+# ------------------------------------------
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+env_pbi_an/
+.python-version
+
+# ------------------------------------------
+# TESTING / COVERAGE
+# ------------------------------------------
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+pytest_cache/
+
+# ------------------------------------------
+# LOGS Y TEMPORALES
+# ------------------------------------------
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+
+# Archivos de diagnóstico
+schema_snippet.txt
+debug_*.json
+error_*.txt
+
+# ------------------------------------------
+# IDE / EDITORES
+# ------------------------------------------
+.vscode/
+!.vscode/settings.json.example
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+
+# ------------------------------------------
+# LINTERS / TYPE CHECKERS
+# ------------------------------------------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pylint.d/
+
+# ------------------------------------------
+# OS
+# ------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ------------------------------------------
+# SECRETOS / CREDENCIALES
+# ------------------------------------------
+secrets/
+*.pem
+*.key
+*.crt
+*.p12
+credentials.json
+service_account.json
+.secrets
+*.secret
+
+# ------------------------------------------
+# DATOS DE PRUEBA (pueden ser sensibles)
+# ------------------------------------------
+test/data/*.pbit
+test/data/*.pbix
+tests/data/*.pbit
+tests/data/*.pbix
+data/
+!data/.gitkeep
+
+# ------------------------------------------
+# NOTEBOOKS (pueden contener outputs)
+# ------------------------------------------
+.ipynb_checkpoints/
+*.ipynb
+!notebooks/*.ipynb
+
+# ------------------------------------------
+# OTROS
+# ------------------------------------------
+# Pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Translations
+*.mo
+*.pot
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Jupyter
+.jupyter/
+
+# Docker
+.docker/
